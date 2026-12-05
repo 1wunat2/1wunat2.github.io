@@ -71,6 +71,6 @@ footer { margin-top: 3rem; font-family: var(--sans); font-size: .8rem; color: va
 .subpages .sub-desc { display: block; color: var(--muted); font-size: .98rem; }
 @media (max-width: 820px) { .subnav { display: contents; } }
 
-/* main table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.5rem 0; font-size: .95rem; }
+main table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 1.5rem 0; font-size: .95rem; }
 main th, main td { text-align: left; padding: .5rem 1.25rem .5rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
-main th { font-family: var(--sans); font-size: .8rem; font-weight: 600; color: var(--muted); } */
+main th { font-family: var(--sans); font-size: .8rem; font-weight: 600; color: var(--muted); }
