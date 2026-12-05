@@ -1,6 +1,6 @@
 ---
 layout: notes
-title: Applied Math
+title: AMATH
 # description: Mechanics, electromagnetism, and quantum courses.
 permalink: /notes/amath/
 data: notes

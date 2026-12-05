@@ -1,6 +1,6 @@
 ---
 layout: notes
-title: Electrical and Computer Engineering
+title: ECE
 # description: Mechanics, electromagnetism, and quantum courses.
 permalink: /notes/ece/
 data: notes

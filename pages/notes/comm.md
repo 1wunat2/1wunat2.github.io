@@ -1,6 +1,6 @@
 ---
 layout: notes
-title: Commerce
+title: COMM
 # description: Mechanics, electromagnetism, and quantum courses.
 permalink: /notes/comm/
 data: notes

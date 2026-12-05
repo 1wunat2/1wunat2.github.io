@@ -1,6 +1,6 @@
 ---
 layout: notes
-title: Statistics
+title: STAT
 # description: Mechanics, electromagnetism, and quantum courses.
 permalink: /notes/stat/
 data: notes

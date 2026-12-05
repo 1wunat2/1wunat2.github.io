@@ -1,6 +1,6 @@
 ---
 layout: notes
-title: Physics
+title: PHYS
 # description: Mechanics, electromagnetism, and quantum courses.
 permalink: /notes/phys/
 data: notes
