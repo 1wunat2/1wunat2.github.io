@@ -7,9 +7,9 @@ Notes I wrote while taking these courses. They reflect my own understanding and 
 
 Due to being busy and having limited time during school terms many of the notes are incomplete. I've only included notes from courses that I've written my own custom notes. I have not and will not be posting the notes I have taken directly within lecture.
 
-You can find my notes on the subpages of select subjects. Below is the list of courses that I have taken throughout my undergrad degree.
+<!-- You can find my notes on the subpages of select subjects. Below is the list of courses that I have taken throughout my undergrad degree. -->
 
-| Term | Course Code | Course Name |
+<!-- | Term | Course Code | Course Name |
 |---|---|---|
 | Fall 2022 | CS 135 | Designing Functional Programming |
 | | MATH 135 | Algebra for Honours Mathematics |
@@ -52,4 +52,4 @@ You can find my notes on the subpages of select subjects. Below is the list of c
 | Winter 2027 | PHYS 334 | Quantum Physics 2 |
 | | AMATH 342 | Computational Methods for Differential Equations |
 | | AMATH 353 | Partial Differential Equations |
-| | PMATH 348 | Fields and Galois Theory |
+| | PMATH 348 | Fields and Galois Theory | -->
